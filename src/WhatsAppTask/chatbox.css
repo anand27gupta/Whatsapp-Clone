@@ -1,0 +1,18 @@
+.chat-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid white;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 1s ease;
+}
+.chat-container:hover {
+  background-color: rgb(58, 9, 3);
+}
+
+.chat-container.active {
+  background-color: brown;
+}

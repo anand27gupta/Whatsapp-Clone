@@ -1,0 +1,20 @@
+/* .para {
+  background-color: #858585;
+  color: black;
+  padding: 25px;
+  border: 2px solid black;
+} */
+
+.container {
+  display: flex;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.image img {
+  height: 200px;
+  width: 200px;
+}
+
+.product-info p {
+  font-weight: 900;
+  max-width: 300px;
+}

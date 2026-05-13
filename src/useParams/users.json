@@ -1,0 +1,64 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Anand",
+            "age": 21,
+            "job": "MERN FullStack"
+        },
+        {
+            "id": 2,
+            "name": "Vishal",
+            "age": 22,
+            "job": "Python FullStack"
+        },
+        {
+            "id": 3,
+            "name": "Rahul",
+            "age": 23,
+            "job": "Java Developer"
+        },
+        {
+            "id": 4,
+            "name": "Sneha",
+            "age": 20,
+            "job": "UI/UX Designer"
+        },
+        {
+            "id": 5,
+            "name": "Kiran",
+            "age": 24,
+            "job": "Data Analyst"
+        },
+        {
+            "id": 6,
+            "name": "Priya",
+            "age": 22,
+            "job": "Frontend Developer"
+        },
+        {
+            "id": 7,
+            "name": "Arjun",
+            "age": 25,
+            "job": "Backend Developer"
+        },
+        {
+            "id": 8,
+            "name": "Meena",
+            "age": 21,
+            "job": "DevOps Engineer"
+        },
+        {
+            "id": 9,
+            "name": "Ravi",
+            "age": 26,
+            "job": "Cloud Engineer"
+        },
+        {
+            "id": 10,
+            "name": "Pooja",
+            "age": 23,
+            "job": "Software Tester"
+        }
+    ]
+}

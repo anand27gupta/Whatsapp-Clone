@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f5f7fb;
+}
+
+
+/* ================= NAVBAR ================= */
+
+nav {
+    width: 100%;
+    height: 90px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 70px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo img {
+    width: 220px;
+}
+
+.nav-links ul {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links ul li a {
+    text-decoration: none;
+    color: #222;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.3s;
+    position: relative;
+}
+
+.nav-links ul li a:hover {
+    color: #ff4d4d;
+}
+
+.nav-links ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: #ff4d4d;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.nav-links ul li a:hover::after {
+    width: 100%;
+}
+
+
+/* ================= CAROUSEL ================= */
+
+.carousel {
+    width: 100%;
+    height: 88vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.carousel img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.carousel button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 55px;
+    height: 55px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(5px);
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.carousel button:hover {
+    background-color: #ff4d4d;
+}
+
+.carousel button:first-child {
+    left: 30px;
+}
+
+.carousel button:last-child {
+    right: 30px;
+}
+
+
+/* ================= COURSES SECTION ================= */
+
+.courses-section {
+    width: 100%;
+    padding: 90px 80px;
+    text-align: center;
+}
+
+.courses-section h1 {
+    font-size: 48px;
+    margin-bottom: 60px;
+    color: #222;
+}
+
+
+/* ================= COURSE CARDS ================= */
+
+.course-cards {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 340px;
+    background-color: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h2 {
+    font-size: 28px;
+    color: #222;
+    margin: 20px;
+}
+
+.card p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.7;
+    padding: 0 20px;
+}
+
+.card button {
+    margin: 25px 0 30px;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 10px;
+    background-color: #111827;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background-color: #ff4d4d;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width: 992px) {
+
+    nav {
+        padding: 0 25px;
+    }
+
+    .carousel {
+        height: 60vh;
+    }
+
+    .courses-section {
+        padding: 70px 20px;
+    }
+
+    .courses-section h1 {
+        font-size: 38px;
+    }
+}
+
+@media(max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+
+    .nav-links ul {
+        margin-top: 15px;
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .carousel {
+        height: 40vh;
+    }
+
+    .carousel button {
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+    }
+
+    .courses-section h1 {
+        font-size: 32px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+.carousel {
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    transition: 0.5s;
+}
+
+.prev,
+.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.prev {
+    left: 20px;
+}
+
+.next {
+    right: 20px;
+}
